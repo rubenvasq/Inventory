@@ -1,0 +1,6 @@
+# Perfil de demostracion (se combina con prod: SPRING_PROFILES_ACTIVE=prod,demo).
+# Ademas de las migraciones normales, aplica db/demo/V9__demo_data.sql, que
+# sustituye el catalogo real por datos ficticios para la demo publica.
+spring:
+  flyway:
+    locations: classpath:db/migration,classpath:db/demo
